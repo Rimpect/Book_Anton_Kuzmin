@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Разработка фронтенд-приложений — хаб</title>
+  <link rel="stylesheet" href="/vendor/hljs/styles/atom-one-dark.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="/vendor/hljs/highlight.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__title">
+      <strong>Разработка фронтенд-приложений</strong>
+      <span>Кузьмин А. Г. · «Питер» · ISBN 978-5-4461-4272-9</span>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button class="tab" data-section="problems">Задания</button>
+      <button class="tab" data-section="answers">Решения</button>
+      <button class="tab" data-section="drills">Упражнения</button>
+      <button class="tab" data-section="code">Код из книги</button>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar__hint">Выберите вкладку</div>
+    </aside>
+    <section class="content" id="content">
+      <div class="placeholder">
+        <h1>👋 Добро пожаловать</h1>
+        <p>Слева выберите раздел. Вкладки сверху переключают между заданиями,
+           решениями, упражнениями и кодом из книги.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

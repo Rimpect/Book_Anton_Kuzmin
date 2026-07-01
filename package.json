@@ -1,0 +1,14 @@
+{
+  "name": "book-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Объединённая страница: задания, решения, упражнения и код книги 'Разработка фронтенд-приложений'",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@highlightjs/cdn-assets": "^11.11.1",
+    "express": "^4.19.2"
+  }
+}
